@@ -1,0 +1,17 @@
+# Data files - do not upload data/patient files
+*.parquet
+*.csv
+*.xlsx
+*.json
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env
+.venv/
+venv/
